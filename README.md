@@ -40,7 +40,7 @@ The system supports the following smart devices and their respective features:
 
 ---
 
-## 🧠 Key OOP Concepts  
+## Key OOP Concepts  
 - **Encapsulation & Abstraction:** Controlled attribute access via getters and setters  
 - **Inheritance & Polymorphism:** Hierarchical structure with virtual methods  
 - **Dynamic Memory Management:** Proper allocation and deallocation of resources  
